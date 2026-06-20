@@ -1,13 +1,4 @@
 #!/usr/bin/env python3
-"""
-Real-Time Driver Drowsiness Detection System
-=============================================
-Authors: Chetana Srinivas, Disha Karanth, Karthik Prasad M
-Institution: RNS Institute of Technology, Bengaluru
-Department: CSE (Data Science)
-Academic Year: 2025-26
-Guide: Ms. Pavithra J
-"""
 
 import cv2
 import dlib
