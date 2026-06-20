@@ -1,20 +1,6 @@
 # 🚗 Real-Time Driver Drowsiness Detection System
 
-> A mini-project submitted in partial fulfillment of the **Bachelor of Engineering** in CSE (Data Science)  
-> **RNS Institute of Technology**, Bengaluru – 2025-26  
-> **Guide:** Ms. Pavithra J, Assistant Professor
 
----
-
-## 👥 Team Members
-
-| Name | USN |
-|---|---|
-| Chetana Srinivas | 1RN23CD022 |
-| Disha Karanth | 1RN23CD030 |
-| Karthik Prasad M | 1RN23CD130 |
-
----
 
 ## 📌 About the Project
 
